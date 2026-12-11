@@ -2,10 +2,10 @@
 
 This page should provide training to people using AKS and related services. 
 
-[AKS workshop](https://docs.microsoft.com/en-us/learn/modules/aks-workshop/)
+[AKS tutorial (learn)](https://learn.microsoft.com/en-us/azure/aks/tutorial-kubernetes-prepare-app)
 
-[AKS tutorial (learn)](https://docs.microsoft.com/en-us/azure/aks/tutorial-kubernetes-prepare-app)
+[AKS Labs](https://azure-samples.github.io/aks-labs/)
 
-[Kubernetes learning path (pdf)](https://azure.microsoft.com/en-us/resources/kubernetes-learning-path/)
+[The AKS Hands-on Workshop](https://github.com/yortch/aks-workshop)
 
-[Kubernetes basics (youtube)](https://www.youtube.com/playlist?list=PLLasX02E8BPCrIhFrc_ZiINhbRkYMKdPT)
+[End-to-End Cloud-Native System Live Demo (Azure, AKS, Terraform)](https://www.youtube.com/watch?v=Ffgyu7bhO8c)
